@@ -1,11 +1,17 @@
 # Changelog
 
 All notable changes to Agent Arcade.
+## [0.6.5] - 2026-11-30
+
+### ⚙️ CI/CD & Build
+
+- Chore: update application dependencies
 ## [0.6.4] - 2026-10-20
 
 ### ⚙️ CI/CD & Build
 
 - Sign Windows release builds with Azure Artifact Signing ([#12](https://github.com/DanWahlin/agent-arcade/issues/12))
+- Release v0.6.4
 ## [0.6.3] - 2026-10-04
 
 ### ⚙️ CI/CD & Build
